@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Funcion&aacute;rios</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <main class="container">
+        <header>
+            <h1>Gest&atilde;o de Funcion&aacute;rios</h1>
+        </header>
+
+        <section class="form-section">
+            <h2>Cadastrar / Atualizar Funcion&aacute;rio</h2>
+            <form id="funcionarioForm">
+                <input type="hidden" id="id">
+                <input type="text" id="nome" placeholder="Nome" required>
+                <input type="text" id="cargo" placeholder="Cargo" required>
+                <input type="number" id="salario" placeholder="Sal&aacute;rio" required>
+                <button type="submit">Salvar</button>
+            </form>
+        </section>
+
+        <section class="list-section">
+            <h2>Lista de Funcion&aacute;rios</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Nome</th>
+                        <th>Cargo</th>
+                        <th>Salário</th>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
+                <tbody id="tabela-funcionarios"></tbody>
+            </table>
+        </section>
+
+        <footer>
+            <p>&copy; 2025 Sistema de Funcionários | Desenvolvido em vídeo aula do Youtube</p>
+        </footer>
+    </main>
+
+    <script src="./script.js"></script>
+</body>
+</html>
